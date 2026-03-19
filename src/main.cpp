@@ -57,6 +57,7 @@ void setup() {
   // Load config from NVS
   delay(10);  // TODO: Would love to remove this, but it seems like config.load() hangs if there is no delay in here
   config.load();
+  displayController.setColors(config.display.darkMode);
 
   const SleepController::WakeReason wakeReason = SleepController::getWakeReason();
   if (wakeReason == SleepController::WakeReason::BUTTON_HOLD) {

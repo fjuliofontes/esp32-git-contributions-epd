@@ -16,6 +16,7 @@ class DisplayController {
   };
 
   explicit DisplayController(bool darkMode);
+  void setColors(bool darkMode);
   void drawBackground();
   void drawText(const String &text, int x, int y);
   void drawText(const String &text, int x, int y, int textSize);

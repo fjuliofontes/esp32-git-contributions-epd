@@ -28,6 +28,11 @@ DisplayController::DisplayController(bool darkMode)
   display.setTextSize(1);
 }
 
+void DisplayController::setColors(bool darkMode) {
+  colors = Colors(darkMode);
+  display.setTextColor(colors.foreground);
+}
+
 void DisplayController::drawBackground() {
   // Fill the background with the configured color
   display.fillRect(0, 0, display.width(), display.height(), colors.background);
